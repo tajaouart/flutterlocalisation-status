@@ -2,7 +2,8 @@ name: check
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Off the top of the hour, when GitHub drops or delays the most scheduled runs.
+    - cron: "2-59/5 * * * *"
   workflow_dispatch:
 
 permissions:
