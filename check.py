@@ -22,14 +22,14 @@ SERVICES = [
     {
         "id": "dashboard",
         "name": "Dashboard",
-        "about": "app.flutterlocalisation.com, where teams edit and review texts",
+        "about": "Where teams edit and review texts, at app.flutterlocalisation.com",
         "url": "https://app.flutterlocalisation.com/",
         "expect": {200},
     },
     {
         "id": "api",
         "name": "API, CLI and MCP",
-        "about": "what the dashboard, fl and editor agents talk to, with its database",
+        "about": "What the dashboard, the fl command and editor agents talk to, with its database",
         "url": "https://api.flutterlocalisation.com/api/health/",
         "expect": {200},
         "body": '"status":"ok"',
@@ -37,7 +37,7 @@ SERVICES = [
     {
         "id": "live",
         "name": "Live updates",
-        "about": "new texts delivered to released apps without a store update",
+        "about": "New texts delivered to released apps without a store update",
         # Without an app key it answers 401: the endpoint is up and refusing.
         "url": "https://api.flutterlocalisation.com/api/v1/translations/live-update/",
         "expect": {401},
@@ -45,7 +45,7 @@ SERVICES = [
     {
         "id": "website",
         "name": "Website and docs",
-        "about": "flutterlocalisation.com",
+        "about": "Product pages, guides and the blog, at flutterlocalisation.com",
         "url": "https://flutterlocalisation.com/",
         "expect": {200},
     },
