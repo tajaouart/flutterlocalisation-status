@@ -1,64 +1,10 @@
 {
- "checked": "2026-11-28T21:22:22+00:00",
+ "checked": "2026-11-29T02:19:41+00:00",
  "services": [
   {
    "id": "dashboard",
    "name": "Dashboard",
    "about": "Where teams edit and review texts, at app.flutterlocalisation.com",
-   "up": true,
-   "ms": 326,
-   "reason": null,
-   "days": {
-    "2026-11-27": [
-     5,
-     5
-    ],
-    "2026-11-28": [
-     3,
-     3
-    ]
-   }
-  },
-  {
-   "id": "api",
-   "name": "API, CLI and MCP",
-   "about": "What the dashboard, the fl command and editor agents talk to, with its database",
-   "up": true,
-   "ms": 821,
-   "reason": null,
-   "days": {
-    "2026-11-27": [
-     5,
-     5
-    ],
-    "2026-11-28": [
-     3,
-     3
-    ]
-   }
-  },
-  {
-   "id": "live",
-   "name": "Live updates",
-   "about": "New texts delivered to released apps without a store update",
-   "up": true,
-   "ms": 512,
-   "reason": null,
-   "days": {
-    "2026-11-27": [
-     5,
-     5
-    ],
-    "2026-11-28": [
-     3,
-     3
-    ]
-   }
-  },
-  {
-   "id": "website",
-   "name": "Website and docs",
-   "about": "Product pages, guides and the blog, at flutterlocalisation.com",
    "up": true,
    "ms": 367,
    "reason": null,
@@ -70,6 +16,76 @@
     "2026-11-28": [
      3,
      3
+    ],
+    "2026-11-29": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "api",
+   "name": "API, CLI and MCP",
+   "about": "What the dashboard, the fl command and editor agents talk to, with its database",
+   "up": true,
+   "ms": 771,
+   "reason": null,
+   "days": {
+    "2026-11-27": [
+     5,
+     5
+    ],
+    "2026-11-28": [
+     3,
+     3
+    ],
+    "2026-11-29": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "live",
+   "name": "Live updates",
+   "about": "New texts delivered to released apps without a store update",
+   "up": true,
+   "ms": 601,
+   "reason": null,
+   "days": {
+    "2026-11-27": [
+     5,
+     5
+    ],
+    "2026-11-28": [
+     3,
+     3
+    ],
+    "2026-11-29": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "website",
+   "name": "Website and docs",
+   "about": "Product pages, guides and the blog, at flutterlocalisation.com",
+   "up": true,
+   "ms": 139,
+   "reason": null,
+   "days": {
+    "2026-11-27": [
+     5,
+     5
+    ],
+    "2026-11-28": [
+     3,
+     3
+    ],
+    "2026-11-29": [
+     1,
+     1
     ]
    }
   }
