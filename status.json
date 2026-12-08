@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-07T21:19:46+00:00",
+ "checked": "2026-12-08T07:09:24+00:00",
  "services": [
   {
    "id": "dashboard",
    "name": "Dashboard",
    "about": "Where teams edit and review texts, at app.flutterlocalisation.com",
    "up": true,
-   "ms": 258,
+   "ms": 220,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -52,6 +52,10 @@
     "2026-12-07": [
      3,
      3
+    ],
+    "2026-12-08": [
+     1,
+     1
     ]
    }
   },
@@ -60,7 +64,7 @@
    "name": "API, CLI and MCP",
    "about": "What the dashboard, the fl command and editor agents talk to, with its database",
    "up": true,
-   "ms": 746,
+   "ms": 717,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -106,6 +110,10 @@
     "2026-12-07": [
      3,
      3
+    ],
+    "2026-12-08": [
+     1,
+     1
     ]
    }
   },
@@ -114,7 +122,7 @@
    "name": "Live updates",
    "about": "New texts delivered to released apps without a store update",
    "up": true,
-   "ms": 596,
+   "ms": 598,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -160,6 +168,10 @@
     "2026-12-07": [
      3,
      3
+    ],
+    "2026-12-08": [
+     1,
+     1
     ]
    }
   },
@@ -214,6 +226,10 @@
     "2026-12-07": [
      3,
      3
+    ],
+    "2026-12-08": [
+     1,
+     1
     ]
    }
   }
