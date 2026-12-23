@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-23T15:16:21+00:00",
+ "checked": "2026-12-23T20:43:04+00:00",
  "services": [
   {
    "id": "dashboard",
    "name": "Dashboard",
    "about": "Where teams edit and review texts, at app.flutterlocalisation.com",
    "up": true,
-   "ms": 167,
+   "ms": 289,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -114,8 +114,8 @@
      4
     ],
     "2026-12-23": [
-     3,
-     3
+     4,
+     4
     ]
    }
   },
@@ -232,8 +232,8 @@
      4
     ],
     "2026-12-23": [
-     3,
-     3
+     4,
+     4
     ]
    }
   },
@@ -242,7 +242,7 @@
    "name": "Live updates",
    "about": "New texts delivered to released apps without a store update",
    "up": true,
-   "ms": 522,
+   "ms": 487,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -350,8 +350,8 @@
      4
     ],
     "2026-12-23": [
-     3,
-     3
+     4,
+     4
     ]
    }
   },
@@ -360,7 +360,7 @@
    "name": "Website and docs",
    "about": "Product pages, guides and the blog, at flutterlocalisation.com",
    "up": true,
-   "ms": 289,
+   "ms": 300,
    "reason": null,
    "days": {
     "2026-11-27": [
@@ -468,8 +468,8 @@
      4
     ],
     "2026-12-23": [
-     3,
-     3
+     4,
+     4
     ]
    }
   }
